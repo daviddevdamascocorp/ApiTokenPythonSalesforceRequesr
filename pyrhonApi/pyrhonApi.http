@@ -1,0 +1,6 @@
+@pyrhonApi_HostAddress = http://localhost:5231
+
+GET {{pyrhonApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
